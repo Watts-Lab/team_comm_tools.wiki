@@ -2,13 +2,14 @@
 E.24 Positivity
 
 # 2. Literature Source (Serial Number, link) 
-E.24
+E.24, https://www.cs.cmu.edu/~ylataus/files/TausczikPennebaker2013.pdf
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-Check how many positive words are contained in the text
-Compute the z score
-Determine a threshold z score (We could do mean i.e the center and anything above the mean)
-Any sentence with a z-score above the threshold value is considered positive.
+- Tokenize text and remove all stop words
+- Check how many positive words are contained in the text
+- Compute the z score (of the number of positive words)
+- Determine a threshold z score (We could do mean i.e the center and anything above the mean)
+- Any sentence with a z-score above the threshold value is considered positive.
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 None
