@@ -1,8 +1,8 @@
 # 1. Feature Name 
-TODO
+[TODO- Serial Number] [TODO - lay name]
 
 # 2. Literature Source (Serial Number, link) 
-TODO
+[TODO- Serial Number], [TODO- link]
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 TODO
