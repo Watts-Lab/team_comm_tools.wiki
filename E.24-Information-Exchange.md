@@ -6,12 +6,12 @@ E.24
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 Word count minus first-person singular pronouns was taken as a measure of information exchange. Then converted to z-scores.
-Step 1 - Word count minus first-person singular pronouns --> "info_exchange_wordcount"
-Step 2 - compute the z-score at the chat level: compute z-score for each message across all conversations --> "zscore_chats"
-Step 3 - compute the z-score at the conversation level: group by batch and round, then compute the z-score for each conversation --> "zscore_conversation"
+* Word count minus first-person singular pronouns --> "info_exchange_wordcount"
+* Compute the z-score at the chat level: compute z-score for each message across all conversations --> "zscore_chats"
+* Compute the z-score at the conversation level: group by batch and round, then compute the z-score for each conversation --> "zscore_conversation"
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
-NA
+[stats.zscore](https://www.statology.org/z-score-python/)
 
 # 5. ML Inputs/Features 
 NA
