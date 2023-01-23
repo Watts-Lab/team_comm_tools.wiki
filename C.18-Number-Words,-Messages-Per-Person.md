@@ -1,5 +1,5 @@
 # 1. Feature Name 
-C.18 Number of Words / Message per person
+C.18 Number of Words, Messages per person
 
 # 2. Literature Source (Serial Number, link) 
 C.18, [My Team Will Go On: Differentiating High and Low Viability Teams through Team Interaction](https://arxiv.org/pdf/2010.07292.pdf)
@@ -29,4 +29,4 @@ average, max, min, std
 p.9 of paper
 
 # 8. Any tweaks/changes/adaptions made from the original source
-TODO
+N/A
