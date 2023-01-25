@@ -11,7 +11,7 @@ Word count minus first-person singular pronouns was taken as a measure of inform
 * Compute the z-score at the conversation level: group by batch and round, then compute the z-score for each conversation --> "zscore_conversation"
 
 # 4. Discussions of the rationales for this computational method
-According to E.24, "The degree of information exchange is reflected in group communication in part by **the quantity of on-task communication**." (p.3) To calculate on-task communication, "Word count is a commonly used crude measure of the total information exchanged. First-person singular pronouns suggest self-focus rather than topic focus, thus we refined the crude measure by penalizing for self-focus rather than topic focus."
+According to E.24, "_The degree of information exchange is reflected in group communication in part by **the quantity of on-task communication**._" (p.3) To calculate on-task communication, "_Word count is a commonly used crude measure of the total information exchanged. First-person singular pronouns suggest self-focus rather than topic focus, thus we refined the crude measure by penalizing for self-focus rather than topic focus._"
 
 Note that in our particular case, our dataset is jury data. Each participant expressed their own opinions in the discussion in order to reach a unanimous decision. Personal opinion acts as an important part in on-task communications, so we might put a question mark on the rationale of penalizing self-focus messages.
 
