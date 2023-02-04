@@ -1,3 +1,4 @@
 Following is the basic structure of the code:
-- [Features Folder] A folder to containing all the individual features for the model
-- [Featurize.py](https://github.com/Watts-Lab/team-process-map/blob/main/feature_engine/featurize.py): 
+- [Features Folder](https://github.com/Watts-Lab/team-process-map/tree/main/feature_engine/features): A folder to containing all the individual features for the model
+- [Featurize.py](https://github.com/Watts-Lab/team-process-map/blob/main/feature_engine/featurize.py): Python class containing the Main Method, calling various functions to compute individual features
+- [Utils](https://github.com/Watts-Lab/team-process-map/tree/restructuring/feature_engine/utils) : A folder containing functions to calculate "utilities" while coding features - eg. Mean, Standard Deviation, Max, Z-score etc. 
