@@ -7,16 +7,16 @@ C.18, [My Team Will Go On: Differentiating High and Low Viability Teams through 
 # 3. Description of how the feature is computed (In Layman’s terms)
 
 # 4. Algorithms used (KNN, Logistic Regression etc.)
-Naive Bayes - [Also Refer #1](https://github.com/Watts-Lab/team-process-map/wiki/Caveats,-Issues-and-Assumptions)
+Naive Bayes #1 at the link - [link](https://github.com/Watts-Lab/team-process-map/wiki/Caveats,-Issues-and-Assumptions)
 
 # 5. ML Inputs/Features
 N/A
 
 # 6. Statistical concepts used
-average, max, min, std
+Standard Deviation, Mean
 
 # 7. Pages of the literature to be referred to for details
-p.9 of paper
+Section 3.2 of the paper
 
 # 8. Any tweaks/changes/adaptions made from the original source
 N/A
