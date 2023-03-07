@@ -5,11 +5,14 @@ E.24 Positivity
 E.24, https://www.cs.cmu.edu/~ylataus/files/TausczikPennebaker2013.pdf
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-- Tokenize text and remove all stop words
-- Check how many positive words are contained in the text
-- Compute the z score (of the number of positive words)
-- Determine a threshold z score (We could do mean i.e the center and anything above the mean)
-- Any sentence with a z-score above the threshold value is considered positive.
+1. Tokenize text and remove all stop words
+2. Check how many positive words are contained in the text
+3. Compute the z score (of the number of positive words)
+4. Determine a threshold z score (We could do mean i.e the center and anything above the mean)
+5. Any sentence with a z-score above the threshold value is considered positive.
+
+List of positive words is obtained from the list of LIWC lexicons
+List of Stop words - [English Stopwords in NLTK Original source](https://gist.github.com/sebleier/554280)
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 None
