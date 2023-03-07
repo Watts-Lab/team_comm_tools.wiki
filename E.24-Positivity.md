@@ -25,3 +25,6 @@ Refer point 6.
 
 # 8. Any tweaks/changes/adaptions made from the original source
 Paper E.24 and relevant citations do not contain exact details about how/ from where to get positive words. We would ideally have to label words as positive and then implement the code. 
+
+# 9. Testing 
+Within positivity_zscore.py file
