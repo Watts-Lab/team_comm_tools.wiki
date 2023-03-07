@@ -16,7 +16,16 @@ Credits: Wikipedia
 [C.18](https://dl.acm.org/doi/pdf/10.1145/3432929?casa_token=B5WlyazkwNIAAAAA:E-1nT55uQnGslAHCfO21sdeaXfaefJsT5ZpU2hq49eagiYaGSGpohlmTyUn4NslWtNOZuAl3XvcFXQ)
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-TODO
+
+1. The dale_chall_helper function takes a text as input and calculates the raw score based on the percentage of difficult words and the average sentence length. It then adjusts the raw score based on a threshold for the percentage of difficult words and returns the adjusted score.
+
+2. The count_syllables function counts the number of syllables in a given word using a set of rules based on vowel sounds.
+
+3. The count_words function counts the number of words in a given text.
+
+4. The count_difficult_words function counts the number of words in a given text that are not in a list of common words from the Dale-Chall word list and have three or more syllables.
+
+5. The classify_text function takes a score as input and returns the corresponding classification based on the score thresholds for easy, medium, and difficult. Classification is also possible as per grades (View the Wikipedia Link)
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 None
