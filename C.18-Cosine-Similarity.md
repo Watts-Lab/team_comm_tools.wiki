@@ -1,6 +1,13 @@
 # 1. Feature Name 
 C.18 Cosine Similarity
 
+Brief Layman Description (Chat GPT) - cosine similarity is a measure of similarity between two vectors in a multi-dimensional space. It is commonly used in natural language processing and information retrieval to compare the similarity of two text documents represented as vectors of word frequencies or other text features.
+
+Cosine similarity measures the cosine of the angle between two vectors in the space. It is calculated by taking the dot product of the two vectors and dividing it by the product of their magnitudes. The resulting value is a number between -1 and 1, where 1 indicates that the two vectors are identical, 0 indicates that they are orthogonal or dissimilar, and -1 indicates that they are diametrically opposed.
+
+In the context of comparing text documents, cosine similarity is used to calculate the similarity between two vectors of word frequencies or other text features, where each dimension of the vector represents the frequency or importance of a particular word or feature in the text. The cosine similarity between two documents is high if they contain similar words or features, and low if they contain different words or features. Cosine similarity is a popular metric for document similarity in information retrieval, document clustering, and recommendation systems.
+
+
 # 2. Literature Source (Serial Number, link) 
 [C.18](https://dl.acm.org/doi/pdf/10.1145/3432929?casa_token=B5WlyazkwNIAAAAA:E-1nT55uQnGslAHCfO21sdeaXfaefJsT5ZpU2hq49eagiYaGSGpohlmTyUn4NslWtNOZuAl3XvcFXQ)
 
