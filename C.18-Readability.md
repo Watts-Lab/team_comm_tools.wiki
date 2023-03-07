@@ -32,7 +32,9 @@ Credits: Wikipedia
 
 4. The count_difficult_words function counts the number of words in a given text that are not in a list of common words from the Dale-Chall word list and have three or more syllables.
 
-5. The classify_text function takes a score as input and returns the corresponding classification based on the score thresholds for easy, medium, and difficult. Classification is also possible as per grades (View the Wikipedia Link)
+5. The classify_text function takes a score as input and returns the corresponding classification based on the score thresholds for easy, medium, and difficult. Classification is also possible as per grades (View the Wikipedia Link).
+<br>
+[Dale-Chall 3000 word list original source](https://countwordsworth.com/download/DaleChallEasyWordList.txt)
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 None
