@@ -5,7 +5,10 @@ C.18 Polarity and Subjectivity
 C.18, [My Team Will Go On: Differentiating High and Low Viability Teams through Team Interaction](https://arxiv.org/pdf/2010.07292.pdf)
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-Polarity and Subjectivity are calculated using the TextBlob library in python. 
+Polarity and Subjectivity are calculated using the TextBlob library in python. We calculate the following for both polarity and subjectivity:
+1. Average
+2. Highest (This is a particular individual)
+3. Lowest (This is a particular individual)
 
 To calculate polarity and subjectivity, we decided to use the TextBlob Library in python. This library is implemented using the Naive Bayes Algorithm, [Refer TextBlob Implementation ](https://github.com/sloria/TextBlob/blob/dev/textblob/en/sentiments.py)which is a "Bag of Words"-based classifier. For example, if the sentence is "Everything in this restaurant was anything but lovely, amazing, wonderful, great!", the sentence actually has a negative meaning as it means that nothing in the restaurant was good. However, the algorithm will classify it as a positive sentence because it simply counts the number of positive and negative words (4 positive words in this case make the sentence positive for the algorithm).
 
