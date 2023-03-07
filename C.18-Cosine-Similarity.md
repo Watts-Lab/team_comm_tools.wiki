@@ -6,9 +6,9 @@ C.18 Cosine Similarity
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 
-1.The get_ngrams_df function is called to create the n-grams(user-specified n) and store them in a new column in df called 'ngrams'. Note that these ngrams are now a list object
+1. The get_ngrams_df function is called to create the n-grams(user-specified n) and store them in a new column in df called 'ngrams'. Note that these ngrams are now a list object
 
-2.The 'ngrams' column is used to create a new column called 'text', which contains the concatenated strings of n-grams for each document. This is done so that they can be used as input into CountVectorizer
+2. The 'ngrams' column is used to create a new column called 'text', which contains the concatenated strings of n-grams for each document. This is done so that they can be used as input into CountVectorizer
 
 3. A CountVectorizer object is created with the specified n-gram range and fitted to the 'text' column.
 
