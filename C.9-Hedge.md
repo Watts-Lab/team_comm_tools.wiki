@@ -6,7 +6,9 @@ Hedge 1.0 [C.9](https://web.stanford.edu/~jurafsky/pubs/ranganath2013.pdf)
 Hedge 2.0 [C.19](https://aclanthology.org/2020.lrec-1.380.pdf) 
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-Hedge 1.0 - Check if the 
+Hedge 1.0 - If any of the following phrases are present in the sentence, the sentence is a hedged sentence - sort of, kind of, I guess, I think, a little, maybe, possibly, probably
+
+
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 None
