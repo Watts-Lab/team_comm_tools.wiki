@@ -11,7 +11,7 @@ E.24, https://www.cs.cmu.edu/~ylataus/files/TausczikPennebaker2013.pdf
 4. Determine a threshold z score (We could do mean i.e the center and anything above the mean)
 5. Any sentence with a z-score above the threshold value is considered positive.
 
-List of positive words is obtained from the list of LIWC lexicons from Dr. Pennebaker.
+List of positive words is obtained from the list of LIWC lexicons from Dr. Pennebaker. <br>
 List of Stop words - [English Stopwords in NLTK Original source](https://gist.github.com/sebleier/554280).
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
