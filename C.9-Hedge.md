@@ -9,39 +9,39 @@ Hedge 2.0 [C.19](https://aclanthology.org/2020.lrec-1.380.pdf)
 Hedge 1.0 - If any of the following phrases are present in the sentence, the sentence is a hedged sentence - sort of, kind of, I guess, I think, a little, maybe, possibly, probably <br>
 <br>
 Hedge 2.0 - The following Pseudocode is used:
-: function ISTRUEHEDGETERM(t)
-2: Rules to disambiguate hedge terms (Elaborated Below)
-3: if t is true hedge term then
-4: return True
-5: end if
-6: return False
-7: end function
-8: function ISHEDGEDSENTENCE(s)
-9: DM ← List of discourse markers
-10: HG ← List of hedge words
-11: P ← List of n-grams from s
-12: B ← List of booster words
-13: status = False
-14: JD ← Jaccard Distance
-15: for A in DM do
-16: for B in P do
-17: if 1 - JD(A,B) ≥ threshold then
-18: status = True
-19: end if
-20: end for
-21: end for
-22: for hedge in HG do
-23: if hedge in s AND ISTRUEHEDGETERM(hedge) then
-24: status = True
-25: end if
-26: end for
-27: for booster in B do
-28: if booster in s and booster is preceded by not
-or without then
-29: status = True
-30: end if
-31: end for
-32: return status 
+- 1: function ISTRUEHEDGETERM(t)
+- 2: Rules to disambiguate hedge terms (Elaborated Below)
+- 3: if t is true hedge term then
+- 4: return True
+- 5: end if
+- 6: return False
+- 7: end function
+- 8: function ISHEDGEDSENTENCE(s)
+- 9: DM ← List of discourse markers
+- 10: HG ← List of hedge words
+- 11: P ← List of n-grams from s
+- 12: B ← List of booster words
+- 13: status = False
+- 14: JD ← Jaccard Distance
+- 15: for A in DM do
+- 16: for B in P do
+- 17: if 1 - JD(A,B) ≥ threshold then
+- 18: status = True
+- 19: end if
+- 20: end for
+- 21: end for
+- 22: for hedge in HG do
+- 23: if hedge in s AND ISTRUEHEDGETERM(hedge) then
+- 24: status = True
+- 25: end if
+- 26: end for
+- 27: for booster in B do
+- 28: if booster in s and booster is preceded by not
+- or without then
+- 29: status = True
+- 30: end if
+- 31: end for
+- 32: return status 
  
 - Rules to disambiguate hedge terms:
     - Rule 1: If token t is (i) a root word, (ii) has the part-of-speech
