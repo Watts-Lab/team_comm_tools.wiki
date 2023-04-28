@@ -90,3 +90,4 @@ C.19 (For Hedge 2.0) - Section 3: Methodology PDF Page 2
 None
 
 # 9. Testing
+View this doc for details about testing https://docs.google.com/document/d/17gJV7_ScNQkR4d8GL5NsWOxY9kajhzJ6tVA8bIZAIGw/edit
