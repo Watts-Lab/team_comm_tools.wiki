@@ -2,7 +2,7 @@
 ConvoKit Features (politeness_features)
 
 # 2. Literature Source (Serial Number, link) 
-ConvoKit(https://convokit.cornell.edu/documentation/politenessStrategies.html) + E.74, [Refer](https://arxiv.org/pdf/1604.07407.pdf)
+[ConvoKit](https://convokit.cornell.edu/documentation/politenessStrategies.html) + E.74, [Refer](https://arxiv.org/pdf/1604.07407.pdf)
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 Pass each utterance (message) and a spacy object (to do the parsing) through the transform_utterance() method of a PolitenessStrategies instance, developed by Convokit. This method "Extract politeness strategies for raw string inputs (or individual utterances)." Some notable politeness annotations returned include HASHEDGE, Factuality, Deference, Gratitude, Apologizing, etc. 
