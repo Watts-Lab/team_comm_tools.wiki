@@ -1,5 +1,5 @@
 # 1. Feature Name 
-
+Conversation level feature.
 Various Discursive Diversity Metrics (E.25):
 
 Discursive Diversity: A measure which reflects how divergent the meanings conveyed by group members in a given conversation were. It uses the converse of cosine similarity (1 - cosine_similarity) to represent this metric. This feature is particularly useful in the context of temporal evaluation, as the degree of divergent speech in a given phase of a conversation (ideation vs. coordination) has been theorized by E.25 to reflect the general performance of the team. 
