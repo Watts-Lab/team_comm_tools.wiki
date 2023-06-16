@@ -28,13 +28,13 @@ Variance in Discursive Diversity (variance_in_DD):
 2. Evaluate discursive diversity for each chunk. 
 3. Compute the variance across all chunks. 
 
-Incongruent Modulation:
+Incongruent Modulation(get_within_person_disc_range):
 1. Split each conversation into 3 distinct chunks. 
 2. Compute the divergence for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
 3. Compute variance amongst all distances for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
 4. Average these two variances. 
 
-Within-person Discursive Range:
+Within-person Discursive Range(get_within_person_disc_range):
 1. Split each conversation into 3 distinct chunks. 
 2. Compute the divergence for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
 3. Compute mean amongst all distances for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
