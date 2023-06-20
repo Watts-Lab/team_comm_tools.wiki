@@ -32,13 +32,13 @@ Incongruent Modulation(get_within_person_disc_range):
 1. Split each conversation into 3 distinct chunks. 
 2. Compute the divergence for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
 3. Compute variance amongst all distances for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
-4. Average these two variances. 
+4. Add these two variances. 
 
 Within-person Discursive Range(get_within_person_disc_range):
 1. Split each conversation into 3 distinct chunks. 
 2. Compute the divergence for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
 3. Compute mean amongst all distances for each speaker between chunk 1 and 2, and subsequently between chunk 2 and 3. 
-4. Average these two means. 
+4. Add these two means. 
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 N/A
@@ -54,4 +54,4 @@ N/A
 [Code](https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2021.4274)
 
 # 8. Any tweaks/changes/adaptions made from the original source
-Step 4 in Incongruent Modulation and Within-person Discursive Range calculation was averaged, whereas the original source summed the variances or means. Change made for preemptive standardization that may be overlooked by the model. 
+Our data allows for the possibility of a NAN average embedding for a given speaker in a given chunk, as there is no guarantee that all speakers contribute in every section of a conversation. This is unlike the original source, where the experiment required all participants to speak during each chunk of the conversation. To account for this difference, if one value is NAN while computing the divergence between a particular transition period for a given speaker, we compute the divergence between the non-NAN embedding and the static NAN embedding. This feature is applied to incongruent modulation and within person discursive range. 
