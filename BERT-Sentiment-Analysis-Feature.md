@@ -2,7 +2,7 @@
 BERT Sentiment Analysis Feature
 
 # 2. Literature Source (Serial Number, link) 
-[E.91] (https://journals.sagepub.com/doi/10.1177/1059601116628720)
+(E.91)[https://journals.sagepub.com/doi/10.1177/1059601116628720]
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 TODO
