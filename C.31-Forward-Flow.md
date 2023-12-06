@@ -6,15 +6,11 @@ C.31 Forward Flow/Lexical Cohesion
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 
-Captures "stream of consciousness", i.e. the evolution of thoughts/chats over time. Conversations that display higher levels of cohesion (determined via cosine similarity) amongst their chats have increased forward flow. Below are two documented methods used to aggregate chats to determine forward flow.
+Captures "stream of consciousness", i.e. the evolution of thoughts/chats over time. Overall, conversations that display higher levels of cohesion (determined via cosine similarity) amongst their chats have increased forward flow. At the chat level, this feature represents the cosine similarity of the current chat to the average of the all the previous chats. 
 
-Pairwise:
-1. Determine cosine similarity between ADJACENT PAIRS of chats. 
-2. Compute the average of these cosine similarities (total_adj_pairs_cosine_sim / num_pairs). 
-
-Cumulative:
-1. Determine average cosine similarity between each chat and all of its preceding chats. 
-2. Compute the average of these averages (total_cumulative_cosine_sim/ num_chats - 1).
+Calculation:
+1. Determine average cosine similarity the current chat and the "average chat" from all previous chats. 
+2. Compute the new "average chat", now incorporating the current chat, before moving on to the next chat.
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 N/A
@@ -29,5 +25,5 @@ N/A
 [Paper] (https://psycnet-apa-org.proxy.library.upenn.edu/fulltext/2019-03039-001.pdf)
 
 # 8. Any tweaks/changes/adaptions made from the original source
-Source used cumulative method to calculate Forward Flow, added adjacent pairs calculation in accordance with similar research projects. 
+For each chat, source computed the average of the distances between a given chat and EACH previous chat, as opposed to one overarching "average chat." Made this modification with runtime in mind. 
 
