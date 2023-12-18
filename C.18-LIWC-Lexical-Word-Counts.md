@@ -1,11 +1,11 @@
 # 1. Feature Name 
-C.18 Number of Words / Message per person
+LIWC and other Lexical Features (Word Counts)
 
 # 2. Literature Source (Serial Number, link) 
 C.18, [My Team Will Go On: Differentiating High and Low Viability Teams through Team Interaction](https://arxiv.org/pdf/2010.07292.pdf)
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-The feature counts how many instances a word from the LIWC corpus was used in a given text message.
+The feature counts how many instances a word from the LIWC corpus was used in a given text message. The value is then normalized as a _rate_ of counts per 100 words.
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 N/A
