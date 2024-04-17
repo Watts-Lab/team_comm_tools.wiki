@@ -9,7 +9,7 @@ Computes counts of Reddit-specific HTML tags and other online-specific text feat
 * All-caps
 * Links
 * User references, indicated by format u/username
-* *Bold*
+* **Bold**
 * Bullet points
 * Numbering
 * Line breaks
