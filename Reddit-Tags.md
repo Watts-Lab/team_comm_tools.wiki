@@ -5,7 +5,21 @@ Reddit Tags
 N/A
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-Computes counts of Reddit-specific HTML tags and other online-specific text features: all-caps, links, user references, bold, bullet points, numbering, line breaks, quotes, block quote responses, ellipses, parentheses, and emojis. These elements carry unique meaning in online contexts, as they influence the meaning and tone of the text. Therefore, we capture these elements using regex patterns and straightforward text processing techniques for scalable and efficient performance.
+Computes counts of Reddit-specific HTML tags and other online-specific text features: 
+* All-caps
+* Links
+* User references, indicated by format u/username
+* *Bold*
+* Bullet points
+* Numbering
+* Line breaks
+* Quotes
+* Block quote responses, indicating if the message is quoting someone else by ">" or "&gt;"
+* Ellipses
+* Parentheses
+* Emojis
+
+These elements carry unique meaning in online contexts, as they influence the meaning and tone of the text. Therefore, we capture these elements using regex patterns and straightforward text processing techniques for scalable and efficient performance.
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
 N/A
