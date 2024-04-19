@@ -5,7 +5,7 @@ Reddit Tags
 N/A
 
 # 3. Description of how the feature is computed (In Layman’s terms)
-Computes counts of Reddit-specific HTML tags and other online-specific text features: 
+This feature is for text chats online. It computes counts of Reddit-specific HTML tags and other online-specific text features: 
 * All-caps
 * Links
 * User references, indicated by format u/username
