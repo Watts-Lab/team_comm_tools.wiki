@@ -8,7 +8,7 @@ Turn-Taking Index
 This feature is about the extent to which people take turns in a conversation. Turns are the number of distinct, broken up "chats" in a row during which a person has the "floor." The turn-taking index distinguishes between teams that have people who speak in big chunks versus teams that have people interrupting each other a great deal. 
 
 # 4. Algorithms used (KNN, Logistic Regression etc.) 
-The turn-taking formula is essentially: **(Number of Turns - 1) / (Total Number of Chats - 1)**
+The turn-taking formula is: **(Number of Turns - 1) / (Total Number of Chats - 1)**
 
 For example, in the following dataframe:
 | speaker_nickname | turn_count |
