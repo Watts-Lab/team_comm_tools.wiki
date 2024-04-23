@@ -38,7 +38,7 @@ N/A
 Code released online: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/T2ZNHE
 
 # 8. Any tweaks/changes/adaptions made from the original source
-In the case of the original paper, turn-taking was actually measured in terms of _actions in a game._ Someone took a "turn" when they made a bunch of uninterrupted turns in a game; then, their turn-taking index divided the number of uninterrupted turns by the total number of turns taken:
+In the original paper, turn-taking was actually measured in terms of _actions in a game._ Someone took a "turn" when they made a bunch of uninterrupted turns in a game; then, their turn-taking index divided the number of uninterrupted turns by the total number of turns taken:
 
 > A group’s turn-taking index for a given round is measured by dividing the number of turns taken (a turn is an uninterrupted sequence of room assignments made by a single player, each defining an intermediate solution) by the total number of solutions generated on a particular task instance.
 
@@ -47,8 +47,7 @@ Why does this matter?
 
 In our case, the turns will be _turns within a conversation_ --- the number of distinct, broken up "chats" in a row during which a person has the "floor." The turn-taking index will therefore distinguish between teams that have people speak in big chunks (you say your piece, then I say mine, debate-style), versus teams that have people interrupting each other a great deal.
 
-# Adapting the existing code
-The existing code for generating a turn-taking index is here (with comments / annotations by Emily):
+We adapted the following function from [Almaatouq, Alsobay et al. (2023)](https://onlinelibrary.wiley.com/doi/pdf/10.1111/tops.12706):
 ```
 def get_consolidated_actions(df_round_data):
     temp_turn_count = 1
