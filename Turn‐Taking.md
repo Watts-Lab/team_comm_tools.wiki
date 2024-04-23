@@ -4,36 +4,6 @@ Turn-Taking Index
 # 2. Literature Source (Serial Number, link) 
 [Almaatouq, Alsobay et al. (2023)](https://onlinelibrary.wiley.com/doi/pdf/10.1111/tops.12706)
 
-We adapted the following function from [Almaatouq, Alsobay et al. (2023)](https://onlinelibrary.wiley.com/doi/pdf/10.1111/tops.12706):
-```
-def get_consolidated_actions(df_round_data):
-    temp_turn_count = 1
-    consolidated_actions = []
-    
-    for turn_index in range(1,len(df_round_data)): # each turn_index is each action --- in our case, one chat.
-
-        # if the person who is speaking in this chat is the same person who spoke in the previous chat
-        if df_round_data.subject_id.values[turn_index] == df_round_data.subject_id.values[turn_index-1]:
-            # track their number of turns: add 1 to the number of turns for that person
-            temp_turn_count += 1
-        else:
-            # we changed speaker, so we store the number of turns the last person took and start tracking the next person
-            consolidated_actions.append((df_round_data.subject_id.values[turn_index-1], temp_turn_count))
-            temp_turn_count = 1
-        
-        # each (team) conversation has its own list of turns that happened
-        if turn_index == max(range(1,len(df_round_data))):
-            consolidated_actions.append((df_round_data.subject_id.values[turn_index], temp_turn_count))
-
-    #Checksum
-    assert sum([x[1] for x in consolidated_actions]) == len(df_round_data)
-
-    df_consolidated_actions = pd.DataFrame(columns=["subject_id", "num_moves"], data=consolidated_actions)
-    
-    return df_consolidated_actions
-
-```
-
 # 3. Description of how the feature is computed (In Layman’s terms)
 This feature is about the extent to which people take turns in a conversation. Turns are the number of distinct, broken up "chats" in a row during which a person has the "floor." The turn-taking index distinguishes between teams that have people who speak in big chunks versus teams that have people interrupting each other a great deal. 
 
@@ -66,6 +36,36 @@ N/A
 
 # 7. Pages of the literature to be referred to for details 
 Code released online: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/T2ZNHE
+
+We adapted the following function from [Almaatouq, Alsobay et al. (2023)](https://onlinelibrary.wiley.com/doi/pdf/10.1111/tops.12706):
+```
+def get_consolidated_actions(df_round_data):
+    temp_turn_count = 1
+    consolidated_actions = []
+    
+    for turn_index in range(1,len(df_round_data)): # each turn_index is each action --- in our case, one chat.
+
+        # if the person who is speaking in this chat is the same person who spoke in the previous chat
+        if df_round_data.subject_id.values[turn_index] == df_round_data.subject_id.values[turn_index-1]:
+            # track their number of turns: add 1 to the number of turns for that person
+            temp_turn_count += 1
+        else:
+            # we changed speaker, so we store the number of turns the last person took and start tracking the next person
+            consolidated_actions.append((df_round_data.subject_id.values[turn_index-1], temp_turn_count))
+            temp_turn_count = 1
+        
+        # each (team) conversation has its own list of turns that happened
+        if turn_index == max(range(1,len(df_round_data))):
+            consolidated_actions.append((df_round_data.subject_id.values[turn_index], temp_turn_count))
+
+    #Checksum
+    assert sum([x[1] for x in consolidated_actions]) == len(df_round_data)
+
+    df_consolidated_actions = pd.DataFrame(columns=["subject_id", "num_moves"], data=consolidated_actions)
+    
+    return df_consolidated_actions
+
+```
 
 # 8. Any tweaks/changes/adaptions made from the original source
 In the original paper, turn-taking was actually measured in terms of _actions in a game._ Someone took a "turn" when they made a bunch of uninterrupted turns in a game; then, their turn-taking index divided the number of uninterrupted turns by the total number of turns taken:
