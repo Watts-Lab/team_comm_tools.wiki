@@ -12,7 +12,13 @@ SECR Module: https://github.com/bbevis/SECR/tree/main
 # 3. Description of how the feature is computed (In Layman’s terms)
 
 We follow a very similar framework to the SECR Module to compute a 39 politeness features for each chat in a conversation. The chats are first preprocessed in the following ways: 
-- Uses general bag-of-words approach to detect whether chats express different politeness sentiments. 
+- Lowercasing all words
+- Remove/expand contractions (i.e don’t to do not; can’t to cannot; let’s to let us)
+- Ensure all characters are legal traditional A-Z alphabet letters by using corresponding RegExs
+
+There are then many general categories of features calculated in different ways. A large portion of them use a standard bag-of-words approach, detecting the number of keywords from a prespecified list stored in keywords.py. We also use Space to get dependency pairs for relevant words, using the token.dep_ to differentiate with negation. Question-related features are computed by counting the number of question words in a chat. 
+
+The corresponding counts are then returned concatenated to the original dataframe. 
 
 # 4. Algorithms used (KNN, Logistic Regression etc.)
 
