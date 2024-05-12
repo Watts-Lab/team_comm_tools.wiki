@@ -11,7 +11,8 @@ SECR Module: https://github.com/bbevis/SECR/tree/main
 
 # 3. Description of how the feature is computed (In Layman’s terms)
 
-Uses general bag-of-words approach to detect whether chats express different politeness sentiments. 
+We follow a very similar framework to the SECR Module to compute a 39 politeness features for each chat in a conversation. The chats are first preprocessed in the following ways: 
+- Uses general bag-of-words approach to detect whether chats express different politeness sentiments. 
 
 # 4. Algorithms used (KNN, Logistic Regression etc.)
 
