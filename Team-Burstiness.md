@@ -11,7 +11,7 @@ Main source of feature comes from the following paper: Teams vs. Crowds: A Field
 
 This conversation-level feature measures the level of burstiness of chats in a conversation. The metric takes a value between -1 and 1, with a higher value indicating higher levels of team burstiness. Teams with higher burstiness would have more spiked patterns in team activity, which tends to indicate a higher sense of responsiveness and connectedness within the team members. 
 
-The metric is calculated by observing the time stamps of each chat and using the computed time_diff in the Temporal Features section. Each chat then has a value corresponding to the elapsed time between the previous chat's time stamp and its own time stamp. We then compute the mean and standard deviation of these time differences for each conversation, and quantify the level of burstiness as:
+The metric is calculated by observing the time stamps of each chat and using the computed time_diff in the Temporal Features section. Each chat then has a value corresponding to the elapsed time between the previous chat's time stamp and its own time stamp. We then compute the mean and standard deviation of this time_diff column for each conversation, and the level of burstiness is quantified as:
 (StdDev - Mean)/(StdDev + Mean). Each conversation therefore has a corresponding burstiness value stored in the feature team_burstiness.
 
 # 4. Algorithms used (KNN, Logistic Regression etc.)
