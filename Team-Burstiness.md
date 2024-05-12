@@ -28,6 +28,6 @@ N/A
 
 # 7. Pages of the literature to be referred to for details
 
-N/A
+Description of metric calculation is given on pages 19-20; relevant/expected values are given in Table 3. 
 
 # 8. Any tweaks/changes/adaptions made from the original source
