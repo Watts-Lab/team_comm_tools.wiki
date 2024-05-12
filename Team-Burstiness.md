@@ -1,0 +1,33 @@
+# 1. Feature Name
+
+Team Burstiness
+
+# 2. Literature Source (Serial Number, link)
+
+Main source of feature comes from the following paper: Teams vs. Crowds: A Field Test of the Relative Contribution of Incentives, Member Ability, and Emergent Collaboration to Crowd-Based Problem Solving Performance written by Rider & Woodley 2016
+(https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2384068)
+
+# 3. Description of how the feature is computed (In Layman’s terms)
+
+The feature effectively measures the level of burstiness of chats in a conversation. The metric takes a value between -1 and 1, with a higher value indicating higher levels of team burstiness. Teams with higher burstiness would have more spiked patterns in team activity, which tends to indicate a higher sense of responsiveness and connectedness within the team members. 
+
+The metric is calculated by observing the time stamps of each chat and using the computed time_diff in the Temporal Features section. Each chat then has a value corresponding to the elapsed time between the previous chat's time stamp and its own time stamp. We then compute the mean and standard deviation of these time differences for each conversation, and quantify the level of burstiness as:
+(StdDev - Mean)/(StdDev + Mean). 
+
+# 4. Algorithms used (KNN, Logistic Regression etc.)
+
+N/A
+
+# 5. ML Inputs/Features
+
+N/A
+
+# 6. Statistical concepts used
+
+N/A
+
+# 7. Pages of the literature to be referred to for details
+
+N/A
+
+# 8. Any tweaks/changes/adaptions made from the original source
