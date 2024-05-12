@@ -4,7 +4,7 @@ Team Burstiness
 
 # 2. Literature Source (Serial Number, link)
 
-Main source of feature comes from the following paper: Teams vs. Crowds: A Field Test of the Relative Contribution of Incentives, Member Ability, and Emergent Collaboration to Crowd-Based Problem Solving Performance written by Reidl & Woodley 2016
+Main source of feature comes from the following paper: Teams vs. Crowds: A Field Test of the Relative Contribution of Incentives, Member Ability, and Emergent Collaboration to Crowd-Based Problem Solving Performance written by Reidl & Woolley 2016
 (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2384068)
 
 # 3. Description of how the feature is computed (In Layman’s terms)
