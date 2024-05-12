@@ -16,7 +16,11 @@ We follow a very similar framework to the SECR Module to compute a 39 politeness
 - Remove/expand contractions (i.e don’t to do not; can’t to cannot; let’s to let us)
 - Ensure all characters are legal traditional A-Z alphabet letters by using corresponding RegExs
 
-There are then many general categories of features calculated in different ways. A large portion of them use a standard bag-of-words approach, detecting the number of keywords from a prespecified list stored in keywords.py. We also use Spacy to get dependency pairs for relevant words, using token.dep_ to differentiate with negation. Question-related features are computed by counting the number of question words in a chat. 
+We then calculate the general categories of features in different ways, following similar structure as the SECR module.
+- count_matches and Adverb_Limiter: calculates features using a standard bag-of-words approach, detecting the number of keywords from a pre-specified list stored in keywords.py. 
+- get_dep_pairs/get_dep_pairs_noneg: use Spacy to get dependency pairs for relevant words, using token.dep_ to differentiate with negation. 
+- Question: Question-related features are computed by counting the number of question words in a chat. 
+- word_start: detect certain conjunctions/affirmation words using pre-specified dictionary 
 
 The corresponding counts are then returned concatenated to the original dataframe. 
 
