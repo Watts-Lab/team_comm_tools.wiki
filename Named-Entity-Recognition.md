@@ -33,7 +33,7 @@ The file should be a dataframe and have the following format:
 
 The feature will not run without a provided training file. The file should contain ¼ of the quantity of named entities you expect to see as examples. For example, in a dataset with 100 named entities, the training file should provide 25 examples. 
 
-1) Threshold for Confidence
+2) Threshold for Confidence
 
 Each predicted named entity is associated with a confidence score that evaluates the probability of prediction of each entity. Users can pass in a cutoff value for the confidence scores. If this value is not provided, the default value is 0.9. 
 
