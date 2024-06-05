@@ -19,11 +19,11 @@ This feature will output the number of named entities in a message, the named en
 N/A
 
 # 5. ML Inputs/Features 
-Users should pass in a training file and a threshold for confidence in the FeatureBuilder constructor. 
+Users should pass in a training file and a threshold for confidence in the FeatureBuilder constructor. The parameter names are as follows:
 
-1) Training File
+1) 'ner_training_df': This parameter expects a pandas DataFrame that contains the training data for named entity recognition.
 
-The file should be a dataframe and have the following format:
+The file should have the following format:
 | sentence_to_train                                  | name_to_train  | 
 |----------------------------------------------------|----------------|
 | Helena’s idea sounds great!                        | Helena         |
@@ -33,10 +33,9 @@ The file should be a dataframe and have the following format:
 
 The feature will not run without a provided training file. The file should contain ¼ of the quantity of named entities you expect to see as examples. For example, in a dataset with 100 named entities, the training file should provide 25 examples. 
 
-2) Threshold for Confidence
+2) 'ner_cutoff': This integer parameter specifies the threshold for confidence score for each prediction.
 
 Each predicted named entity is associated with a confidence score that evaluates the probability of prediction of each entity. Users can pass in a cutoff value for the confidence scores. If this value is not provided, the default value is 0.9. 
-
 
 # 6. Statistical concepts used 
 N/A
